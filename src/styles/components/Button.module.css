@@ -1,0 +1,78 @@
+.button {
+  width: 100%;
+  background: #1f4f82;
+  color: #ffffff;
+  border: none;
+  border-radius: 22px;
+  padding: 16px 20px;
+  margin-bottom: 35px;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  cursor: pointer;
+  box-shadow: 0 6px 3px rgba(0, 0, 0, 0.15);
+  transition: all 0.25s ease;
+  position: relative;
+  top: 0;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 3px rgba(0, 0, 0, 0.15);
+}
+
+.button:active {
+  transform: translateY(0);
+  box-shadow: 0 6px 3px rgba(0, 0, 0, 0.15);
+}
+
+.button:last-child {
+  margin-bottom: 0;
+}
+
+.button svg {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+
+.button.searching svg {
+  transform: translateX(-133px);
+}
+
+.button span {
+  transition: opacity 0.2s;
+  white-space: nowrap;
+}
+
+/* Стили для поиска внутри кнопки */
+.button .hiddenInput {
+  position: absolute;
+  left: 32px;
+  right: 12px;
+  width: calc(100% - 44px);
+  height: 100%;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: inherit;
+  font-size: inherit;
+  cursor: text;
+  z-index: 2;
+}
+
+.button.searching .hiddenInput {
+  opacity: 1;
+  pointer-events: all;
+}
+
+.button.searching span {
+  opacity: 0;
+}

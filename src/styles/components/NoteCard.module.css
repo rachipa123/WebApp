@@ -1,0 +1,54 @@
+.noteCard {
+  background-color: #ffffff;
+  border-radius: 15px;
+  padding: 15px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s;
+}
+
+.noteCard:active {
+  transform: scale(0.99);
+}
+
+.noteHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.noteTitle {
+  background-color: #4f8f7b;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: normal;
+}
+
+.icons {
+  display: flex;
+  gap: 10px;
+}
+
+.icons i {
+  cursor: pointer;
+  color: #333;
+  font-size: 14px;
+  transition: opacity 0.2s;
+}
+
+.icons i:active {
+  opacity: 0.6;
+}
+
+.noteBody {
+  background-color: #f0f0f0;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 14px;
+  color: #333;
+  word-wrap: break-word;
+  white-space: pre-wrap;
+}

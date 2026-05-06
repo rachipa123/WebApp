@@ -1,0 +1,65 @@
+.table {
+  margin-top: 10px;
+}
+
+.tableHeader {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.colName {
+  background: #2e7ea7;
+  color: white;
+  padding: 10px;
+  border-radius: 12px;
+  width: 68%;
+  font-size: 13px;
+  text-align: center;
+}
+
+.colScore {
+  background: #7fbf3f;
+  color: white;
+  padding: 10px;
+  border-radius: 12px;
+  width: 28%;
+  font-size: 13px;
+  text-align: center;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.subject {
+  background: #f1f3f5;
+  padding: 12px;
+  border-radius: 14px;
+  width: 68%;
+  font-size: 13px;
+  color: #444;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.score {
+  background: #f1f3f5;
+  padding: 12px;
+  border-radius: 14px;
+  width: 28%;
+  font-size: 14px;
+  font-weight: bold;
+  text-align: center;
+  color: #666;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.noGrades {
+  text-align: center;
+  padding: 40px 20px;
+  color: #666;
+  font-size: 16px;
+  background: transparent;
+}

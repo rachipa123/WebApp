@@ -1,0 +1,39 @@
+.backButton {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  background: rgba(31, 79, 130, 0.9);
+  backdrop-filter: blur(10px);
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 10px 18px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  transition: all 0.2s ease;
+  z-index: 100;
+}
+
+.backButton:hover {
+  background: #1f4f82;
+  transform: translateX(-2px);
+}
+
+.backButton:active {
+  transform: translateX(0);
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+  fill: white;
+}
+
+.backButton span {
+  line-height: 1;
+}
